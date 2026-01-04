@@ -1,0 +1,1 @@
+aparece ancha la imagen ahora que me doy cuenta
